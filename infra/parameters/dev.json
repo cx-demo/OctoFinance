@@ -1,0 +1,39 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "location": {
+      "value": "eastus"
+    },
+    "appName": {
+      "value": "octofinance-dev-app"
+    },
+    "managedEnvironmentName": {
+      "value": "octofinance-dev-env"
+    },
+    "containerImage": {
+      "value": "ghcr.io/cx-demo/octofinance:latest"
+    },
+    "storageAccountName": {
+      "value": "octofindevsa001"
+    },
+    "fileShareName": {
+      "value": "appdata"
+    },
+    "environmentStorageName": {
+      "value": "appdata"
+    },
+    "targetPort": {
+      "value": 8000
+    },
+    "containerCpu": {
+      "value": "0.5"
+    },
+    "containerMemory": {
+      "value": "1Gi"
+    },
+    "fileShareQuotaGiB": {
+      "value": 100
+    }
+  }
+}
